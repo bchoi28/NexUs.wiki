@@ -1,0 +1,19 @@
+* `/`
+   * `Splash`
+* `/signup`
+   * `SignUpForm`
+* `/signin`
+   * `SignInForm`
+* `/feed`
+   * `PostIndex`
+     * `PostIndexItem`
+       * `Comments`
+         * `Replies`
+* `/users/profile`
+   * `UsersProfile`
+* `/users/:id`
+   * `OtherProfile`
+* `/users/:id/network`
+   * `Connections`
+     * `ConnectionsList`
+
