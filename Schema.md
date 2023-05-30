@@ -9,12 +9,12 @@ Column Name | Data Type | Details
 `profile_url` | string | indexed, unique
 `fname` | string | not null
 `lname` | string | not null
-`headline` | string | not null
-`pronouns` | string | not null
+`headline` | string |
+`pronouns` | string |
 `about` | text |
-`country_region` | string | not null
-`postal_code` | string |
-`city` | string | not null
+`location_country_region` | string | not null
+`location_postal_code` | string |
+`location_city` | string | not null
 `session_token` | string | not null, indexed, unique
 `password_digest` | string | not null
 `created_at` | datetime | not null
