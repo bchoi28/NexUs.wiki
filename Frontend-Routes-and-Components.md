@@ -1,19 +1,32 @@
 * `/`
-   * `Splash`
+   * `SplashPage`
+     * `SplashSignInform`
+     * `SplashNavBar`
 * `/signup`
+   * `SignUpPage`
    * `SignUpForm`
-* `/signin`
+   * `NameForm`
+* `/login`
+   * `SignInPage`
    * `SignInForm`
+* `/logout`
+   * `Logout`
 * `/feed`
-   * `PostIndex`
-     * `PostIndexItem`
-       * `Comments`
-         * `Replies`
-* `/users/profile`
-   * `UsersProfile`
-* `/users/:id`
-   * `OtherProfile`
-* `/users/:id/network`
-   * `Connections`
-     * `ConnectionsList`
+   * `Feed`
+     * `FeedNavBar`
+     * `ProfileBadge`
+     * `PostIndex`
+        * `PostItem`
+        * `Comment`
+        * `Like`
+* `/profile/:id`
+   * `ProfilePage`
+     * `FeedNavBar`
+     * `ExperienceItem`
+     * `OtherUserItem`
+* `/mynetwork`
+   * `NetworkPage`
+     * `ConnectionRequestItem`
+     * `ConnectionItem`
+
 
