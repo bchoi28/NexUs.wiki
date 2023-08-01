@@ -19,11 +19,9 @@
 * `POST` `/api/posts` - create a new post
 * `PATCH` `/api/posts/:id` - edit a post
 * `DELETE` `/api/posts/:id` - delete a post
-
 * `POST` `/api/posts/:post_id/comments` - create a comment on a post
 * `PATCH` `/api/posts/:post_id/comments/:id` - edit a comment
 * `POST` `/api/posts/:post_id/comments/:id` - delete a comment
-
 * `POST` `/api/posts/:post_id/likes` - like a post
 * `POST` `/api/posts/:post_id/likes/:id` - unlike a post
 
