@@ -1,5 +1,7 @@
 Welcome to the NexUs wiki!
 
+Enter the Nexusverse [here](https://nexus-zblj.onrender.com). 
+
 # NexUs Design Documents
 
 * [MVP List](https://github.com/bchoi28/NexUs/wiki/MVP-List)
